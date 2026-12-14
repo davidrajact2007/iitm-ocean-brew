@@ -12,6 +12,9 @@ export const pool = mysql.createPool({
   namedPlaceholders: true,
   charset: "utf8mb4",
   timezone: "Z",
+  ssl: {
+    rejectUnauthorized: true,
+  },
 });
 
 export async function pingDb() {
