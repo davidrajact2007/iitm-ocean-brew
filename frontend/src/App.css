@@ -6746,3 +6746,101 @@
     padding: 9px 14px;
   }
 }
+
+@media (max-width: 520px) {
+.hero {
+  padding-top: 34px;
+  padding-bottom: 30px;
+}
+.hero-copy h1 {
+  font-size: clamp(2rem, 8vw, 2.5rem);
+  line-height: 1.12;
+  margin-bottom: 14px;
+}
+.hero-lede {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+.hero-actions {
+  gap: 10px;
+}
+.hero-actions .btn {
+  min-height: 46px;
+  padding: 12px 14px;
+}
+.hero-points {
+  margin-top: 16px;
+  gap: 7px;
+}
+.feature-strip {
+  padding: 12px 0;
+}
+.feature-strip-grid {
+  gap: 10px;
+}
+.feature-strip-item {
+  padding: 8px 5px;
+}
+.feature-strip-item strong {
+  font-size: 11px;
+}
+.feature-strip-item small {
+  font-size: 10px;
+}
+.section {
+  padding: 32px 0;
+}
+.story-section {
+  padding: 36px 0;
+}
+.story-grid {
+  gap: 22px;
+}
+.story-images {
+  max-width: 300px;
+  margin: 0 auto;
+}
+.story-copy h2 {
+  font-size: 1.65rem;
+  margin-bottom: 12px;
+}
+.story-copy > p {
+  font-size: 13px;
+  line-height: 1.65;
+  margin-bottom: 10px;
+}
+.story-values {
+  gap: 10px;
+  margin: 18px 0;
+}
+.why-grid {
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.why-card {
+  padding: 20px;
+}
+.why-icon {
+  margin-bottom: 12px;
+}
+.cta-section {
+  padding: 10px 0 34px;
+}
+.cta-card {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 26px 22px;
+}
+.location-strip {
+  padding: 30px 0;
+}
+.location-grid {
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+.location-details {
+  gap: 12px;
+}
+}
